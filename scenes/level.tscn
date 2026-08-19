@@ -5,13 +5,15 @@
 [ext_resource type="Texture2D" uid="uid://jys37nbh1cxe" path="res://artes/Ambiente/Decorativos/bush.png" id="3_bush"]
 [ext_resource type="Texture2D" uid="uid://cwlij7dxjg5we" path="res://artes/Ambiente/Decorativos/rock.png" id="4_rock"]
 [ext_resource type="Texture2D" uid="uid://bap4uf5b8ahgp" path="res://artes/Ambiente/Decorativos/pine.png" id="5_pine"]
-[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="6_player"]
-[ext_resource type="PackedScene" path="res://scenes/placa.tscn" id="7_placa"]
+[ext_resource type="PackedScene" uid="uid://dm4llwt7k3v50" path="res://scenes/player.tscn" id="6_player"]
+[ext_resource type="PackedScene" uid="uid://dpmjikj1kt488" path="res://scenes/placa.tscn" id="7_placa"]
 [ext_resource type="PackedScene" uid="uid://dirpvn4q6s02i" path="res://scenes/cereja.tscn" id="8_cereja"]
-[ext_resource type="PackedScene" path="res://scenes/inimigo.tscn" id="9_inimigo"]
+[ext_resource type="PackedScene" uid="uid://c526ioqdthqs3" path="res://scenes/inimigo.tscn" id="9_inimigo"]
 [ext_resource type="PackedScene" path="res://scenes/killzone.tscn" id="10_killzone"]
 [ext_resource type="PackedScene" uid="uid://cehldju8r0g0w" path="res://scenes/hud.tscn" id="11_hud"]
 [ext_resource type="PackedScene" path="res://scenes/pause_menu.tscn" id="12_pause"]
+[ext_resource type="PackedScene" uid="uid://cqkuuyog5erm" path="res://scenes/power_up.tscn" id="13_64w2a"]
+[ext_resource type="PackedScene" uid="uid://b3t6oay1olu44" path="res://scenes/inimigo_2.tscn" id="14_fpun6"]
 
 [node name="Level" type="Node2D" unique_id=1324155158]
 
@@ -66,7 +68,7 @@ position = Vector2(1128, 182)
 [node name="Placa" parent="." unique_id=1807670692 instance=ExtResource("7_placa")]
 position = Vector2(1200, 182)
 
-[node name="Mensagem" parent="Placa" index="2"]
+[node name="Mensagem" parent="Placa" index="2" unique_id=301622914]
 offset_left = -248.0
 offset_top = -79.0
 offset_right = -136.0
@@ -81,5 +83,13 @@ position = Vector2(640, 300)
 [node name="HUD" parent="." unique_id=1259305448 instance=ExtResource("11_hud")]
 
 [node name="PauseMenu" parent="." unique_id=782692046 instance=ExtResource("12_pause")]
+
+[node name="powerUp" parent="." unique_id=1656131943 instance=ExtResource("13_64w2a")]
+position = Vector2(758, 163)
+
+[node name="inimigo2" parent="." unique_id=397210904 instance=ExtResource("14_fpun6")]
+position = Vector2(453, 177)
+
+[connection signal="body_entered" from="powerUp" to="Player" method="_on_power_up_body_entered"]
 
 [editable path="Placa"]

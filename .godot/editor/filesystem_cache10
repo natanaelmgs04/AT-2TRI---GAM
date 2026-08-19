@@ -1,182 +1,197 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1787081322
-icon.svg::CompressedTexture2D::8666951959136522819::1785105004::1785108215::1::::<><><>0<>0<>464205363ee99e72b225487abdc92d95<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-::res://artes/::1787081417
-Exemplo.png::CompressedTexture2D::2601128229707081317::1785702883::1787081246::1::::<><><>0<>0<>1e3351e5c24bcd5e56e3554029fdefa9<>res://.godot/imported/Exemplo.png-a8b334521eb17e12f67faa819e308dc6.ctex::
-::res://artes/Ambiente/::1787081246
-tileset.png::CompressedTexture2D::5934028127147965034::1785702883::1787081246::1::::<><><>0<>0<>959351530fea1359f959130709f98601<>res://.godot/imported/tileset.png-1f22e3ccee1d02d3a1f03478b98355b6.ctex::
-::res://artes/Ambiente/Background/::1787081246
-back.png::CompressedTexture2D::3673860066579700723::1785702883::1787081246::1::::<><><>0<>0<>bd610f0eb1aee04d4a22d3dcbcd8ba2e<>res://.godot/imported/back.png-75ff2eaaf9a8be6384ce4afb0b2c8226.ctex::
-middle.png::CompressedTexture2D::1431914123203997131::1785702883::1787081246::1::::<><><>0<>0<>27670e27db538f00be1f412554263b81<>res://.godot/imported/middle.png-c8bce15c5dc7e5770a9c92630efb6157.ctex::
-props.png::CompressedTexture2D::4258139279827703983::1785702883::1787081246::1::::<><><>0<>0<>0a4323051af52d27f4deef4ef4c5fe9c<>res://.godot/imported/props.png-0963262b86ce508ae6fb1a9af43da69b.ctex::
-::res://artes/Ambiente/Decorativos/::1787081246
-big-crate.png::CompressedTexture2D::9093869873162487055::1785702883::1787081246::1::::<><><>0<>0<>f26ef3c39e1641b900f7826efa95a769<>res://.godot/imported/big-crate.png-680f05591dc20f75a70f6c6a3abd70dd.ctex::
-block-big.png::CompressedTexture2D::2660734255034175245::1785702883::1787081246::1::::<><><>0<>0<>deb6235b90198143baefdce3de393f02<>res://.godot/imported/block-big.png-6ff7cce7a8faedc858b82ea4a4e554a9.ctex::
-block.png::CompressedTexture2D::5262746214474975542::1785702884::1787081246::1::::<><><>0<>0<>5e50a76fee33d986993bf1099a5a5c55<>res://.godot/imported/block.png-b21112a4197c66281270f8769a8299ac.ctex::
-bush.png::CompressedTexture2D::682389267824336314::1785702884::1787081246::1::::<><><>0<>0<>47adafea7997abed00fa96abd5d2e6df<>res://.godot/imported/bush.png-b0118e478f5bc7aec86c264e85b09400.ctex::
-crank-down.png::CompressedTexture2D::5831198195384137175::1785702883::1787081246::1::::<><><>0<>0<>4004c5493f5a31ce17bdd31249ea4d17<>res://.godot/imported/crank-down.png-585d81833d5e597a0d3217bd9ae98ccd.ctex::
-crank-up.png::CompressedTexture2D::7910623258629738023::1785702884::1787081246::1::::<><><>0<>0<>f4aa434bc5e87d440f58873b80987514<>res://.godot/imported/crank-up.png-3be2400b4373c3207f020e3482f4646b.ctex::
-crate.png::CompressedTexture2D::1576580246681874849::1785702883::1787081246::1::::<><><>0<>0<>e32a4607e6805956c0161bd78345d356<>res://.godot/imported/crate.png-2933308ab5b762abc79b291899c6aecd.ctex::
-door-opened.png::CompressedTexture2D::7238135560639539353::1785702883::1787081246::1::::<><><>0<>0<>656b1b17c7220dcadb8d249097f77891<>res://.godot/imported/door-opened.png-abd6304904b66fd38c6203a188aa2819.ctex::
-door.png::CompressedTexture2D::1439856918030489289::1785702884::1787081246::1::::<><><>0<>0<>e1c2e975733cf3468a24b0c0f287f755<>res://.godot/imported/door.png-7d8d369451a94b5cbf24b0336b29848b.ctex::
-face-block.png::CompressedTexture2D::6616240356109044708::1785702884::1787081246::1::::<><><>0<>0<>86068f942cdd4118f717c9370c968f88<>res://.godot/imported/face-block.png-4013177e6c8ef7befa7d52908bf58728.ctex::
-house.png::CompressedTexture2D::3230124854923058754::1785702884::1787081246::1::::<><><>0<>0<>869a5a492e0ed3bc4a42273227c0c1fc<>res://.godot/imported/house.png-867df19b14c34ab1ad18e8053cf05e31.ctex::
-palm.png::CompressedTexture2D::3702376157778831581::1785702884::1787081246::1::::<><><>0<>0<>09523e19f82dcd397de96805b9b92fc5<>res://.godot/imported/palm.png-1041c472274c360efd7d398a2763a1e9.ctex::
-pine.png::CompressedTexture2D::2419183167722749095::1785702884::1787081246::1::::<><><>0<>0<>406c49aa3b10202334ed3831db516435<>res://.godot/imported/pine.png-9928ae042a79f55f91abc4829bdd366e.ctex::
-plant-house.png::CompressedTexture2D::1269368972045798202::1785702884::1787081246::1::::<><><>0<>0<>88e97cc305a20faa71876f1c6fef319a<>res://.godot/imported/plant-house.png-9a31cf506ecba1ff4fbb00929a3cd4af.ctex::
-platform-long.png::CompressedTexture2D::1856304328536232829::1785702884::1787081246::1::::<><><>0<>0<>73a0f3a59ea7520050a81e3340fe844a<>res://.godot/imported/platform-long.png-f9cbf13a846cf643f76fd09fffe3d162.ctex::
-rock-1.png::CompressedTexture2D::8628838987881615835::1785702884::1787081246::1::::<><><>0<>0<>bdccfcfc7e1527d080193f4db16218bb<>res://.godot/imported/rock-1.png-3716f9517085c8b5e8baf3416562ede6.ctex::
-rock-2.png::CompressedTexture2D::5129967262462583076::1785702884::1787081246::1::::<><><>0<>0<>e277fd69e2b835add659a1e793af3bc4<>res://.godot/imported/rock-2.png-a2bb18d12f3843517166e93161fbf7f6.ctex::
-rock.png::CompressedTexture2D::6340207577243778760::1785702883::1787081246::1::::<><><>0<>0<>b39985af8d72a2ec7f48c1671cfdf858<>res://.godot/imported/rock.png-d56017466e945c1712b2b2a07c187e66.ctex::
-shrooms.png::CompressedTexture2D::1041299729922091608::1785702883::1787081246::1::::<><><>0<>0<>10281a243767944f130ab79264274d3d<>res://.godot/imported/shrooms.png-86dfe2d7aa457c69501f55aab5e8218e.ctex::
-sign.png::CompressedTexture2D::8173221636298133113::1785702884::1787081246::1::::<><><>0<>0<>3521b6ccd4ed268b4e53ef1b2f113470<>res://.godot/imported/sign.png-b4664034469c00ee1657ff45ae1cefcb.ctex::
-skulls.png::CompressedTexture2D::6079829885163264103::1785702884::1787081246::1::::<><><>0<>0<>d4ac1eb72742ee9bc7677953355c52e5<>res://.godot/imported/skulls.png-0993d2d5cc87c283df5f8d685a1dd889.ctex::
-small-platform.png::CompressedTexture2D::6394249263279332054::1785702884::1787081246::1::::<><><>0<>0<>decd35ada6e2d0725ecc52b51968d883<>res://.godot/imported/small-platform.png-f503ea9226399e18df1e3342f408090e.ctex::
-spike-skull.png::CompressedTexture2D::3179901528755202168::1785702883::1787081246::1::::<><><>0<>0<>5995647f7c4da1b19fdfd61ccb4f010b<>res://.godot/imported/spike-skull.png-fca4aaf25b5fb0812306c28f1185fac2.ctex::
-spikes-top.png::CompressedTexture2D::8810140970759753225::1785702884::1787081246::1::::<><><>0<>0<>f520bb80ba3465cedd641ac2d6f37f75<>res://.godot/imported/spikes-top.png-1d9ff9f9bb75c7ffa3ccd6a739a4ee7a.ctex::
-spikes.png::CompressedTexture2D::4522210111237208775::1785702884::1787081246::1::::<><><>0<>0<>adfe1cfb12b8bf42b2332d5533d81be0<>res://.godot/imported/spikes.png-e66b6f4dffec5c973231c3539cc53784.ctex::
-straw-house.png::CompressedTexture2D::7508065233102663480::1785702883::1787081246::1::::<><><>0<>0<>9a01ceedb27ddb711a7e1f15162d3330<>res://.godot/imported/straw-house.png-44004987a547607118e8d14601814ddd.ctex::
-tree-house.png::CompressedTexture2D::8894642586607424375::1785702884::1787081246::1::::<><><>0<>0<>dee4fb1928c546cd84c74f4694c77214<>res://.godot/imported/tree-house.png-5b7cd41b5d832da7c9f09840abf19b9d.ctex::
-tree.png::CompressedTexture2D::960785555453638383::1785702884::1787081246::1::::<><><>0<>0<>6c4b2ef3c250f98d61b1a3a13e8ff316<>res://.godot/imported/tree.png-b98d41a3ec5e306b953d6c7a45e8525e.ctex::
-wooden-house.png::CompressedTexture2D::7889159833546459608::1785702884::1787081246::1::::<><><>0<>0<>f7efd503df55e16b745854b4bd3f02dc<>res://.godot/imported/wooden-house.png-2d16ce53044c0a9a5316cbd0433e848e.ctex::
-::res://artes/Coletaveis e Efeitos/::1787081399
-::res://artes/Coletaveis e Efeitos/Sunnyland FX/::1786677700
-::res://artes/Coletaveis e Efeitos/Sunnyland FX/Previews/::1786677700
-::res://artes/Coletaveis e Efeitos/Sunnyland FX/Sprites/::1786677700
-::res://artes/Coletaveis e Efeitos/Sunnyland FX/Sprites/enemy-death/::1786680255
-enemy-death-1.png::CompressedTexture2D::1267397155789347758::1785702883::1787081418::1::::<><><>0<>0<>b2544e74132e6fad40da75a4798a841c<>res://.godot/imported/enemy-death-1.png-63eeeddb04fc7068809577d1e12142e6.ctex::
-enemy-death-2.png::CompressedTexture2D::852637904436698978::1785702883::1787081418::1::::<><><>0<>0<>3d48b36884aaf8b051fa9b55216ad7bb<>res://.godot/imported/enemy-death-2.png-522f9c1f9b28f0a34e61a203e4f80c1a.ctex::
-enemy-death-3.png::CompressedTexture2D::1589511605596193122::1785702883::1787081418::1::::<><><>0<>0<>a91e81e6379d9829b3d39c073ee1873e<>res://.godot/imported/enemy-death-3.png-e84dcb30a952f792e7c477ec2905c744.ctex::
-enemy-death-4.png::CompressedTexture2D::2838702132132963618::1785702883::1787081418::1::::<><><>0<>0<>97b43ab50d1c2e67226df693ab76b14f<>res://.godot/imported/enemy-death-4.png-b95068c21a75392e1a8ea5f5cbb72972.ctex::
-enemy-death-5.png::CompressedTexture2D::9107650110265543346::1785702883::1787081418::1::::<><><>0<>0<>7450e89c9e790db54f9b7e3afc45c83c<>res://.godot/imported/enemy-death-5.png-4c4fcc6620ff91fc02c303222797c8e1.ctex::
-enemy-death-6.png::CompressedTexture2D::9193276918492369753::1785702883::1787081418::1::::<><><>0<>0<>f2bc88cee6c9ee01656468b261227eba<>res://.godot/imported/enemy-death-6.png-cb99ecc294e0aeb1fac255a936e84a13.ctex::
-::res://artes/Coletaveis e Efeitos/Sunnyland FX/Sprites/item-feedback/::1786680255
-item-feedback-1.png::CompressedTexture2D::119140609056186639::1785702883::1787081418::1::::<><><>0<>0<>86211697eb72f22dc7c9afcb5969fef5<>res://.godot/imported/item-feedback-1.png-91295230236c9c7f0e08299c0a0081f9.ctex::
-item-feedback-2.png::CompressedTexture2D::1206285697073836413::1785702883::1787081418::1::::<><><>0<>0<>1e99b8923023457e07991197b7ce7c6f<>res://.godot/imported/item-feedback-2.png-7158914423053e87db0651606fe4a1f8.ctex::
-item-feedback-3.png::CompressedTexture2D::1944750812110280856::1785702883::1787081418::1::::<><><>0<>0<>186eaad0b37333f771dab4bd4a4a04e5<>res://.godot/imported/item-feedback-3.png-6a7cf972ce9149d5bd10658711d7316a.ctex::
-item-feedback-4.png::CompressedTexture2D::8356741883339056651::1785702883::1787081418::1::::<><><>0<>0<>5401ffb5d4e5527cd3b96d70c6c3cfb1<>res://.godot/imported/item-feedback-4.png-3ee9ba7dfd80d4dcd4414f2b36e80da4.ctex::
-::res://artes/Coletaveis e Efeitos/Sunnyland FX/Spritesheets/::1786680255
-enemy-deadth.png::CompressedTexture2D::598257894104184775::1785702883::1787081418::1::::<><><>0<>0<>348aa17ef20ce9e42151307194a0a684<>res://.godot/imported/enemy-deadth.png-b3e83a1f90dda6b2c04c2abac13260ca.ctex::
-item-feedback.png::CompressedTexture2D::6509768236553840667::1785702883::1787081418::1::::<><><>0<>0<>915522b2a448c5b84c5d077d1d1c5444<>res://.godot/imported/item-feedback.png-86e11fefa5c3aefd0bdcba23924101a9.ctex::
-::res://artes/Coletaveis e Efeitos/Sunnyland items/::1787081202
-::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/::1786677700
-::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/::1787081246
-cherry-1.png::CompressedTexture2D::4244492968944277987::1785702883::1787081418::1::::<><><>0<>0<>1f1dd12df713c40ecba53e01e217ce82<>res://.godot/imported/cherry-1.png-f6d54cc6a8f06a7862302761ef2b8481.ctex::
-cherry-2.png::CompressedTexture2D::3178543783889343354::1785702883::1787081418::1::::<><><>0<>0<>dcb999443ad4fa6cd50bfa2203a245b8<>res://.godot/imported/cherry-2.png-a8050a7c4e2fbd365b339fa75c94beab.ctex::
-cherry-3.png::CompressedTexture2D::4028976743062700125::1785702883::1787081418::1::::<><><>0<>0<>a227ea3b1d6bbbb2c98d559a64081a26<>res://.godot/imported/cherry-3.png-7f161634100fc1a4bd3302d6e1a8d26f.ctex::
-cherry-4.png::CompressedTexture2D::8602970918638178552::1785702883::1787081418::1::::<><><>0<>0<>12f21ef138c559070678c40b37ccec5b<>res://.godot/imported/cherry-4.png-50a434318b32cd3e77262163e2c288dc.ctex::
-cherry-5.png::CompressedTexture2D::8843653690345150020::1785702883::1787081418::1::::<><><>0<>0<>f286dbb3572c54fb418d03c047d4cf87<>res://.godot/imported/cherry-5.png-393645502385b6ef41478814f676ccea.ctex::
-cherry-6.png::CompressedTexture2D::2145907072768098545::1785702883::1787081418::1::::<><><>0<>0<>62064c30baa1ce4e6f5b63569c85547e<>res://.godot/imported/cherry-6.png-d64674d2f8485190b38be6aafb3c5e87.ctex::
-cherry-7.png::CompressedTexture2D::6018963320434718479::1785702883::1787081418::1::::<><><>0<>0<>2fe6e428bb4dc5115ee5acba88a7356e<>res://.godot/imported/cherry-7.png-1976133315084c9422edd9f83f1ab994.ctex::
-::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/gem/::1787081246
-gem-1.png::CompressedTexture2D::5425026869407624659::1785702883::1787081418::1::::<><><>0<>0<>faedb91b5083975f719797bbb21a5160<>res://.godot/imported/gem-1.png-f6bd8a4a0c03370f95926ce8a9173a31.ctex::
-gem-2.png::CompressedTexture2D::2984380888829003415::1785702883::1787081418::1::::<><><>0<>0<>b596990ecff5a720f5d7aea94c747b7f<>res://.godot/imported/gem-2.png-67a019682b9609dc6d593086995b4214.ctex::
-gem-3.png::CompressedTexture2D::6070009399774515433::1785702883::1787081418::1::::<><><>0<>0<>fec711b2be198d22e346c3509c121596<>res://.godot/imported/gem-3.png-eee47197e14d6d4023da3936849793db.ctex::
-gem-4.png::CompressedTexture2D::5845548466004607682::1785702883::1787081418::1::::<><><>0<>0<>aa099f7b181c10b69696059d8b8d227c<>res://.godot/imported/gem-4.png-808b5245b4985ad97dc27178ef7bdfc1.ctex::
-gem-5.png::CompressedTexture2D::505448568928920415::1785702883::1787081418::1::::<><><>0<>0<>8095af859beeeef2036a9ffaa08dcbb3<>res://.godot/imported/gem-5.png-10f945af82b53461b83850cf0034794a.ctex::
-::res://artes/Coletaveis e Efeitos/Sunnyland items/Spritesheets/::1787081246
-cherry.png::CompressedTexture2D::7305799564051814720::1785702883::1787081418::1::::<><><>0<>0<>b2a75c3a50600cd99b42aa70fa723ea9<>res://.godot/imported/cherry.png-37cbe1d85188b802d755d45992e2f0a8.ctex::
-gem.png::CompressedTexture2D::4407584251782037626::1785702883::1787081418::1::::<><><>0<>0<>6506fae258a9483c25a392ce6ee517ee<>res://.godot/imported/gem.png-7e7733d6ceeddc259cab6caf034cadde.ctex::
-::res://artes/Personagem e Inimigos/::1787081218
-::res://artes/Personagem e Inimigos/eagle/::1787081239
-::res://artes/Personagem e Inimigos/eagle/Sprites/::1786677699
-::res://artes/Personagem e Inimigos/eagle/Sprites/attack/::1787081246
-eagle-attack-1.png::CompressedTexture2D::7502984343531551476::1785702884::1787081246::1::::<><><>0<>0<>9981d5b3d5e8f2392c3d8b26d08049a7<>res://.godot/imported/eagle-attack-1.png-56a4ec11f4dd7c1bb0706cbc41fcdec9.ctex::
-eagle-attack-2.png::CompressedTexture2D::4563780686391904909::1785702884::1787081246::1::::<><><>0<>0<>96c1f79bcff7004a4a9c11c293fc89cb<>res://.godot/imported/eagle-attack-2.png-c6b0c28cdc144fe3564b07e2f83745ce.ctex::
-eagle-attack-3.png::CompressedTexture2D::3039626504075717341::1785702884::1787081246::1::::<><><>0<>0<>fe0b3369d8d46b00ed956630b9205cea<>res://.godot/imported/eagle-attack-3.png-12e2ec6fe2b4bb60dd8a63cbe1721247.ctex::
-eagle-attack-4.png::CompressedTexture2D::4268421798781892960::1785702884::1787081246::1::::<><><>0<>0<>9f55df0d6f7f9f0434fdcb443e711422<>res://.godot/imported/eagle-attack-4.png-fceaf1e21824e8380753d6d6fd229d27.ctex::
-::res://artes/Personagem e Inimigos/eagle/Spritesheets/::1787081246
-eagle-attack.png::CompressedTexture2D::7866916194152863::1785702884::1787081246::1::::<><><>0<>0<>468e5fea25519b80ce6a7a6fed7fa0c1<>res://.godot/imported/eagle-attack.png-54d1124587035147a0f65abee5ca6546.ctex::
-::res://artes/Personagem e Inimigos/frog/::1787081235
-::res://artes/Personagem e Inimigos/frog/Sprites/::1786677699
-::res://artes/Personagem e Inimigos/frog/Sprites/idle/::1787081246
-frog-idle-1.png::CompressedTexture2D::5111612583080812196::1785702884::1787081246::1::::<><><>0<>0<>7fdc30536a86abd87f26948f953b39cd<>res://.godot/imported/frog-idle-1.png-379e1621301709e1c4328ce0ce4ec4fd.ctex::
-frog-idle-2.png::CompressedTexture2D::499023576848853717::1785702884::1787081246::1::::<><><>0<>0<>9b3c00232842c71a5e4004b75e84f8de<>res://.godot/imported/frog-idle-2.png-bdd5b7f3f40ab532d28455a8894c445d.ctex::
-frog-idle-3.png::CompressedTexture2D::243837402411558998::1785702884::1787081246::1::::<><><>0<>0<>de30eca38f3348840f1f961e78ad26a0<>res://.godot/imported/frog-idle-3.png-71a54598a80e8961820c1c5faf5c7382.ctex::
-frog-idle-4.png::CompressedTexture2D::5140161996528061062::1785702884::1787081246::1::::<><><>0<>0<>6f366d5738643bb8e254f6b1f041285f<>res://.godot/imported/frog-idle-4.png-d4630df0bab3a98f8cd79bc1ecced544.ctex::
-::res://artes/Personagem e Inimigos/frog/Sprites/jump/::1787081246
-frog-jump-1.png::CompressedTexture2D::5707469612576685705::1785702884::1787081246::1::::<><><>0<>0<>af3cb0bf630a3f86873495e0ce71b1f3<>res://.godot/imported/frog-jump-1.png-43629d4f1a24cc062182669fc6f05a52.ctex::
-frog-jump-2.png::CompressedTexture2D::5448127759653952981::1785702884::1787081246::1::::<><><>0<>0<>4b30e909c8800fca8f300d10ea64dd74<>res://.godot/imported/frog-jump-2.png-cc9f5a55eed6990eb5b0e50fbc264dde.ctex::
-::res://artes/Personagem e Inimigos/frog/Spritesheets/::1787081246
-frog-idle.png::CompressedTexture2D::4823983618509062446::1785702884::1787081246::1::::<><><>0<>0<>5ab1ade328663ffabafe5ab064d8720a<>res://.godot/imported/frog-idle.png-accf316bf25368acad945354a67b8cf7.ctex::
-frog-jump.png::CompressedTexture2D::7112049823018993628::1785702884::1787081246::1::::<><><>0<>0<>f34a2d8e25cd18151063d740b48e1821<>res://.godot/imported/frog-jump.png-918a7882a2af721a850a14de58b826c1.ctex::
-::res://artes/Personagem e Inimigos/Inimigo Original/::1787081246
-spritesheet.png::CompressedTexture2D::7916598776815987080::1785702884::1787081246::1::::<><><>0<>0<>341633c46bf19f73a9f37c84e1c45b01<>res://.godot/imported/spritesheet.png-b5a118062b5d55a5000f75fe4fa1ca2b.ctex::
-::res://artes/Personagem e Inimigos/Inimigo Original/opossum/::1787081246
-opossum-1.png::CompressedTexture2D::2120700556009944933::1785702884::1787081246::1::::<><><>0<>0<>500f3552756c574266ca327aec81a663<>res://.godot/imported/opossum-1.png-f1e1db74a7c29eb2897a7854e1acc60a.ctex::
-opossum-2.png::CompressedTexture2D::938788647676924865::1785702884::1787081246::1::::<><><>0<>0<>f91dea9444518453a733d0e4d3c2bbed<>res://.godot/imported/opossum-2.png-98671ad06bc33f4c42c6fc52ff9385f8.ctex::
-opossum-3.png::CompressedTexture2D::4172326557195196647::1785702884::1787081246::1::::<><><>0<>0<>b0e6ad91364b5522b4087dcdfdcf4d14<>res://.godot/imported/opossum-3.png-6024fcd3c7a52dcf3db1381fc0d60e4e.ctex::
-opossum-4.png::CompressedTexture2D::1031698592679094815::1785702884::1787081246::1::::<><><>0<>0<>ce27a6ac0cbedcfd4db5ebd41f25f73a<>res://.godot/imported/opossum-4.png-adcf4547bca92e6785dca1e376ab65a6.ctex::
-opossum-5.png::CompressedTexture2D::1644540910811028792::1785702884::1787081246::1::::<><><>0<>0<>5a41d1c2256a8ea8d8e3c24e815823d0<>res://.godot/imported/opossum-5.png-bb9618c8839cfd5f76ce42914c943097.ctex::
-opossum-6.png::CompressedTexture2D::6629827426485882173::1785702884::1787081246::1::::<><><>0<>0<>9d89cbaff83ab3d3146b8d54b3e67c66<>res://.godot/imported/opossum-6.png-8850a35241069225d123b2cbf9759422.ctex::
-::res://artes/Personagem e Inimigos/Player/::1787081246
-Spritesheet.png::CompressedTexture2D::1064412914349077905::1785702884::1787081246::1::::<><><>0<>0<>6ce34fa028f35d4270cd1d1a62285c78<>res://.godot/imported/Spritesheet.png-08330622f0e3e67a010f6f6ba4d62759.ctex::
-::res://artes/Personagem e Inimigos/Player/Sprites/::1786677699
-::res://artes/Personagem e Inimigos/Player/Sprites/climb/::1787081246
-player-climb-1.png::CompressedTexture2D::4735782499326010070::1785702884::1787081246::1::::<><><>0<>0<>59b06188420ab132b5e1315158c1c7c5<>res://.godot/imported/player-climb-1.png-7117f9211f7284c61774886cd65dbe2a.ctex::
-player-climb-2.png::CompressedTexture2D::1748811956944177487::1785702884::1787081246::1::::<><><>0<>0<>e10619e8efd9e81bf710188e015fd4c0<>res://.godot/imported/player-climb-2.png-4a47a56e6f580ad45c945bad5908a28a.ctex::
-player-climb-3.png::CompressedTexture2D::3185038247295687697::1785702884::1787081246::1::::<><><>0<>0<>c34198f3e47e2eb6aacae31f30aa21ee<>res://.godot/imported/player-climb-3.png-deaafc434823f07c91979ea5a79986ff.ctex::
-::res://artes/Personagem e Inimigos/Player/Sprites/crouch/::1787081246
-player-crouch-1.png::CompressedTexture2D::3918346813364936968::1785702884::1787081246::1::::<><><>0<>0<>adec64d9d5714864e422d21be2ee510a<>res://.godot/imported/player-crouch-1.png-4e522888bacd3ad54c7016bdfa6aafae.ctex::
-player-crouch-2.png::CompressedTexture2D::274587096325019893::1785702884::1787081245::1::::<><><>0<>0<>55cfd117ae41d2c974339179b49e73b6<>res://.godot/imported/player-crouch-2.png-5adc03a12554d9b949910e1d372adf44.ctex::
-::res://artes/Personagem e Inimigos/Player/Sprites/Dizzy/::1787081246
-Dizzy1.png::CompressedTexture2D::1236302368995067106::1785702884::1787081245::1::::<><><>0<>0<>71c0017f6b2e9c352d466626fd04d103<>res://.godot/imported/Dizzy1.png-20494d77f0e4646bf6d2fda113973600.ctex::
-Dizzy2.png::CompressedTexture2D::6292453939768851748::1785702884::1787081245::1::::<><><>0<>0<>cd02081047221408e790ca2f83ba94b8<>res://.godot/imported/Dizzy2.png-82a1d033862f4e64b54f5f330440537c.ctex::
-Dizzy3.png::CompressedTexture2D::2774693619536227774::1785702884::1787081245::1::::<><><>0<>0<>efe88cab7a8090bd0b09b3e0cd9886ef<>res://.godot/imported/Dizzy3.png-05c4047a12d896e8f1f3efefb8efd9d1.ctex::
-Dizzy4.png::CompressedTexture2D::1301945703805364598::1785702884::1787081245::1::::<><><>0<>0<>3af6ce2f96a225b8fe56b5095e709394<>res://.godot/imported/Dizzy4.png-46e49e49eed1b2bca57c8832f0e2452a.ctex::
-Dizzy5.png::CompressedTexture2D::4045006441888372762::1785702884::1787081245::1::::<><><>0<>0<>6abaa54a31e01e4685addaabf2d7ee01<>res://.godot/imported/Dizzy5.png-dc558ebea286fba42fc7a5e2371baf17.ctex::
-Dizzy6.png::CompressedTexture2D::2222566079812730410::1785702884::1787081246::1::::<><><>0<>0<>d1caf12fb19d2d8a0ecbf0f6f751c4dc<>res://.godot/imported/Dizzy6.png-1707b905a6a98fe273e2e7f510ebb02e.ctex::
-::res://artes/Personagem e Inimigos/Player/Sprites/hurt/::1787081246
-player-hurt-1.png::CompressedTexture2D::656283952274940246::1785702884::1787081246::1::::<><><>0<>0<>32833723b2a9b224aa837cab3fd6dc2e<>res://.godot/imported/player-hurt-1.png-b573eba943b67ad864477460aeaa41bd.ctex::
-player-hurt-2.png::CompressedTexture2D::4615786672606928213::1785702884::1787081246::1::::<><><>0<>0<>f26d61a624b99cbfa3640239b31b2efd<>res://.godot/imported/player-hurt-2.png-a692ec168dd67d72091c93473df534d1.ctex::
-::res://artes/Personagem e Inimigos/Player/Sprites/Hurt2/::1787081246
-hurt-2.png::CompressedTexture2D::4090700302805630688::1785702884::1787081246::1::::<><><>0<>0<>58371979e4be3053c0a78a9d89e768f9<>res://.godot/imported/hurt-2.png-f3758c14ab692538a95244be9bfd4721.ctex::
-::res://artes/Personagem e Inimigos/Player/Sprites/idle/::1787081246
-player-idle-1.png::CompressedTexture2D::7751675664877760844::1785702884::1787081246::1::::<><><>0<>0<>f59fe198ec3035860b81840b49f43fad<>res://.godot/imported/player-idle-1.png-dd7a6b18f8835ee90d9debb51496d3d9.ctex::
-player-idle-2.png::CompressedTexture2D::9175236612670744522::1785702884::1787081246::1::::<><><>0<>0<>22c1af9fe89e18bda45d9b7268e97e77<>res://.godot/imported/player-idle-2.png-fcd78c484a32dc16cbafa852c6d0a4fd.ctex::
-player-idle-3.png::CompressedTexture2D::7737042157296210278::1785702884::1787081246::1::::<><><>0<>0<>2da4faf1ff1ddc4a66f6b8eff9d7170f<>res://.godot/imported/player-idle-3.png-07a580ab0af9a4eb1f21f4c8a89749d8.ctex::
-player-idle-4.png::CompressedTexture2D::6877471943846352534::1785702884::1787081246::1::::<><><>0<>0<>ca29ef288bd761f72681c90a2782efed<>res://.godot/imported/player-idle-4.png-5965e3b751a9b378312ffea7c92627c4.ctex::
-::res://artes/Personagem e Inimigos/Player/Sprites/jump/::1787081246
-player-jump-1.png::CompressedTexture2D::3582860714916408863::1785702884::1787081246::1::::<><><>0<>0<>768d18e4c956748caadfd0304156987f<>res://.godot/imported/player-jump-1.png-3b35c70abcfcb485201fb7846d140226.ctex::
-player-jump-2.png::CompressedTexture2D::4562130529867339787::1785702884::1787081246::1::::<><><>0<>0<>ba67d2c54963f3c2d1767eb85f38ef69<>res://.godot/imported/player-jump-2.png-5df757ca2078990d8ddb0f0eaa4f7855.ctex::
-::res://artes/Personagem e Inimigos/Player/Sprites/LookUp/::1787081246
-lookUp.png::CompressedTexture2D::8679984484435627759::1785702884::1787081246::1::::<><><>0<>0<>e206e3ab3ba02c4a3106464af6ea7073<>res://.godot/imported/lookUp.png-7dede42f7d5a82a3ffce0c545b7c0cfb.ctex::
-::res://artes/Personagem e Inimigos/Player/Sprites/Roll/::1787081246
-Roll1.png::CompressedTexture2D::2594989272592616606::1785702884::1787081246::1::::<><><>0<>0<>1760ca1364c080eec69646fae94dcabb<>res://.godot/imported/Roll1.png-deab55196e5c1e942089fbce4f5a160d.ctex::
-Roll2.png::CompressedTexture2D::5852585337367769005::1785702884::1787081246::1::::<><><>0<>0<>8eb9361421fb96b49b226e07bf5139db<>res://.godot/imported/Roll2.png-af9049c4da11278c7577fca26542326d.ctex::
-Roll3.png::CompressedTexture2D::6048894838201142913::1785702884::1787081246::1::::<><><>0<>0<>0a4f3b71de51eed41f1377482903c41f<>res://.godot/imported/Roll3.png-bb6fdd2eca040ccf28bf913c2e47eaf0.ctex::
-Roll4.png::CompressedTexture2D::639397453363369679::1785702884::1787081246::1::::<><><>0<>0<>f8345f6077dec523f2f508d55e58d493<>res://.godot/imported/Roll4.png-95845645e9d9db1aa36ff4b0f4e87919.ctex::
-::res://artes/Personagem e Inimigos/Player/Sprites/run/::1787081246
-player-run-1.png::CompressedTexture2D::8693181418839552414::1785702884::1787081246::1::::<><><>0<>0<>955d217e3a1a75325d48639bc343e806<>res://.godot/imported/player-run-1.png-cdb8f8fa568525157b213978cf526969.ctex::
-player-run-2.png::CompressedTexture2D::6415540993505931082::1785702884::1787081246::1::::<><><>0<>0<>21a139805977a61e68b8296ba6f764ad<>res://.godot/imported/player-run-2.png-3a6a1986ef88ffac760d89add8eee086.ctex::
-player-run-3.png::CompressedTexture2D::995550167583203728::1785702884::1787081246::1::::<><><>0<>0<>44d595f00b793fdfd1b51fba6787a047<>res://.godot/imported/player-run-3.png-692a345f6cb33a6e17d10f878341b65d.ctex::
-player-run-4.png::CompressedTexture2D::5750496971102340745::1785702884::1787081246::1::::<><><>0<>0<>bc71b86a8e00e81ffbb03f9fefff267c<>res://.godot/imported/player-run-4.png-aa697a0054f692225039fbe6de6df48c.ctex::
-player-run-5.png::CompressedTexture2D::9000887874935649828::1785702884::1787081246::1::::<><><>0<>0<>79e2d47af891e0d9ce67ec915175698a<>res://.godot/imported/player-run-5.png-256f9683340635f6089a708edb3428ff.ctex::
-player-run-6.png::CompressedTexture2D::4924248356772148147::1785702884::1787081246::1::::<><><>0<>0<>03f2f6d119ba7c1734d55fa6f6cac51c<>res://.godot/imported/player-run-6.png-b2a05455a9fb0a5ed6842752d952a7dc.ctex::
-::res://artes/Personagem e Inimigos/Player/Sprites/Victory/::1787081246
-Victory.png::CompressedTexture2D::1296350443245595727::1785702884::1787081246::1::::<><><>0<>0<>b6150a4abe7d126ed3fe05608931ca39<>res://.godot/imported/Victory.png-58f192f60a21057a70a166842b26a5ff.ctex::
-::res://artes/Personagem e Inimigos/Player/Sprites/WallGrab/::1787081246
-wall-grab1.png::CompressedTexture2D::2756649273113526568::1785702884::1787081246::1::::<><><>0<>0<>9dac12107f9565bb9c14cf9b3d150cc6<>res://.godot/imported/wall-grab1.png-ae223061eff3281d131a7b1e6e774f09.ctex::
-wall-grab2.png::CompressedTexture2D::2595403815201821105::1785702884::1787081246::1::::<><><>0<>0<>e1c3ff329d5fcd762d02b0cf63ae62fb<>res://.godot/imported/wall-grab2.png-c5b79c8f0bbb128e37a85a3212fe08c5.ctex::
-::res://resources/::1787080685
-ground_tileset.tres::TileSet::8517712374820970278::1787080685::0::1::::<><><>0<>0<><>::uid://cqsqtuggcphdq::::res://arte/ambiente/tileset.png
-::res://scenes/::1787081387
-cereja.tscn::PackedScene::7756816206938088642::1787080967::0::1::::<><><>0<>0<><>::uid://blw5galla7mga::::res://scripts/cereja.gd<>uid://b1qcgdagekm4j::::res://arte/Decorativos/Sunnyland items/Sprites/cherry/cherry-1.png<>uid://bljyffntywjd7::::res://arte/Decorativos/Sunnyland items/Sprites/cherry/cherry-2.png<>uid://bxnwwnarg877v::::res://arte/Decorativos/Sunnyland items/Sprites/cherry/cherry-3.png<>uid://dutlw6jvcvoxk::::res://arte/Decorativos/Sunnyland items/Sprites/cherry/cherry-4.png<>uid://dx86xi7bef6yq::::res://arte/Decorativos/Sunnyland items/Sprites/cherry/cherry-5.png<>uid://5tq1navml6q4::::res://arte/Decorativos/Sunnyland items/Sprites/cherry/cherry-6.png<>uid://cr0vpgfqcbaqh::::res://arte/Decorativos/Sunnyland items/Sprites/cherry/cherry-7.png
-hud.tscn::PackedScene::5068721135648212600::1786851723::0::1::::<><><>0<>0<><>::uid://budhukih1t87j::::res://scripts/hud.gd
-inimigo.tscn::PackedScene::-1::1786679961::0::1::::<><><>0<>0<><>::res://scripts/inimigo.gd<>res://arte/Personagem e Inimigos/Opossum/opossum/opossum-1.png<>res://arte/Personagem e Inimigos/Opossum/opossum/opossum-2.png<>res://arte/Personagem e Inimigos/Opossum/opossum/opossum-3.png<>res://arte/Personagem e Inimigos/Opossum/opossum/opossum-4.png<>res://arte/Personagem e Inimigos/Opossum/opossum/opossum-5.png<>res://arte/Personagem e Inimigos/Opossum/opossum/opossum-6.png
-killzone.tscn::PackedScene::-1::1785105046::0::1::::<><><>0<>0<><>::res://scripts/killzone.gd
-level.tscn::PackedScene::3654818225453991458::1787080825::0::1::::<><><>0<>0<><>::uid://dtmbqi8pvd1m5::::res://resources/ground_tileset.tres<>uid://bslv657lkuxlb::::res://arte/ambiente/Background/back.png<>uid://jys37nbh1cxe::::res://arte/ambiente/Props/bush.png<>uid://cwlij7dxjg5we::::res://arte/ambiente/Props/rock.png<>uid://bap4uf5b8ahgp::::res://arte/ambiente/Props/pine.png<>res://scenes/player.tscn<>res://scenes/placa.tscn<>res://scenes/cereja.tscn<>res://scenes/inimigo.tscn<>res://scenes/killzone.tscn<>uid://cehldju8r0g0w::::res://scenes/hud.tscn<>res://scenes/pause_menu.tscn
-main_menu.tscn::PackedScene::-1::1785105059::0::1::::<><><>0<>0<><>::res://scripts/main_menu.gd
-pause_menu.tscn::PackedScene::-1::1785105064::0::1::::<><><>0<>0<><>::res://scripts/pause_menu.gd
-placa.tscn::PackedScene::-1::1786679989::0::1::::<><><>0<>0<><>::res://scripts/placa.gd<>res://arte/ambiente/Props/sign.png
-player.tscn::PackedScene::-1::1787081387::0::1::::<><><>0<>0<><>::uid://cwktvwf3qt0rv::::res://scripts/player.gd<>uid://dio773ks8cmym::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-1.png<>uid://d3ys2okmc1e3s::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-2.png<>uid://dih47o0ph4gru::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-3.png<>uid://c48q7ttk08tja::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-4.png<>uid://brbtgssq7e6s6::::res://artes/Personagem e Inimigos/Player/Sprites/jump/player-jump-1.png<>uid://b586vgr3uvj68::::res://artes/Personagem e Inimigos/Player/Sprites/jump/player-jump-2.png<>res://arte/Decorativos/Sunnyland FX/Sprites/item-feedback/item-feedback-1.png
-::res://scripts/::1787080967
-cereja.gd::GDScript::3205746516341105692::1787006121::0::1::::<>Area2D<><>0<>0<><>::
-game_manager.gd::GDScript::3360344382532234774::1785105006::0::1::::<>Node<><>0<>0<><>::
-hud.gd::GDScript::3796851962488906725::1786680007::0::1::::<>CanvasLayer<><>0<>0<><>::
-inimigo.gd::GDScript::792458391774687404::1786856338::0::1::::<>CharacterBody2D<><>0<>0<><>::
-killzone.gd::GDScript::905815648102437200::1785105019::0::1::::<>Area2D<><>0<>0<><>::
-main_menu.gd::GDScript::820924222303875107::1786680001::0::1::::<>Control<><>0<>0<><>::
-pause_menu.gd::GDScript::5807655787482568486::1785105032::0::1::::<>CanvasLayer<><>0<>0<><>::
-placa.gd::GDScript::5788743172432869087::1786855612::0::1::::<>Area2D<><>0<>0<><>::
-player.gd::GDScript::6338831994030152723::1787080967::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://::1787141579
+::res://artes/::1787137899
+Exemplo.png::CompressedTexture2D::2601128229707081317::1787137864::1787137899::1::::<><><>0<>0<>1e3351e5c24bcd5e56e3554029fdefa9<>res://.godot/imported/Exemplo.png-a8b334521eb17e12f67faa819e308dc6.ctex::
+::res://artes/Ambiente/::1787137899
+tileset.png::CompressedTexture2D::5934028127147965034::1787137864::1787137899::1::::<><><>0<>0<>959351530fea1359f959130709f98601<>res://.godot/imported/tileset.png-1f22e3ccee1d02d3a1f03478b98355b6.ctex::
+::res://artes/Ambiente/Background/::1787137899
+back.png::CompressedTexture2D::3673860066579700723::1787137864::1787137899::1::::<><><>0<>0<>bd610f0eb1aee04d4a22d3dcbcd8ba2e<>res://.godot/imported/back.png-75ff2eaaf9a8be6384ce4afb0b2c8226.ctex::
+middle.png::CompressedTexture2D::1431914123203997131::1787137864::1787137899::1::::<><><>0<>0<>27670e27db538f00be1f412554263b81<>res://.godot/imported/middle.png-c8bce15c5dc7e5770a9c92630efb6157.ctex::
+props.png::CompressedTexture2D::4258139279827703983::1787137864::1787137899::1::::<><><>0<>0<>0a4323051af52d27f4deef4ef4c5fe9c<>res://.godot/imported/props.png-0963262b86ce508ae6fb1a9af43da69b.ctex::
+::res://artes/Ambiente/Decorativos/::1787137899
+big-crate.png::CompressedTexture2D::9093869873162487055::1787137864::1787137899::1::::<><><>0<>0<>f26ef3c39e1641b900f7826efa95a769<>res://.godot/imported/big-crate.png-680f05591dc20f75a70f6c6a3abd70dd.ctex::
+block-big.png::CompressedTexture2D::2660734255034175245::1787137864::1787137899::1::::<><><>0<>0<>deb6235b90198143baefdce3de393f02<>res://.godot/imported/block-big.png-6ff7cce7a8faedc858b82ea4a4e554a9.ctex::
+block.png::CompressedTexture2D::5262746214474975542::1787137864::1787137899::1::::<><><>0<>0<>5e50a76fee33d986993bf1099a5a5c55<>res://.godot/imported/block.png-b21112a4197c66281270f8769a8299ac.ctex::
+bush.png::CompressedTexture2D::682389267824336314::1787137864::1787137899::1::::<><><>0<>0<>47adafea7997abed00fa96abd5d2e6df<>res://.godot/imported/bush.png-b0118e478f5bc7aec86c264e85b09400.ctex::
+crank-down.png::CompressedTexture2D::5831198195384137175::1787137864::1787137899::1::::<><><>0<>0<>4004c5493f5a31ce17bdd31249ea4d17<>res://.godot/imported/crank-down.png-585d81833d5e597a0d3217bd9ae98ccd.ctex::
+crank-up.png::CompressedTexture2D::7910623258629738023::1787137864::1787137899::1::::<><><>0<>0<>f4aa434bc5e87d440f58873b80987514<>res://.godot/imported/crank-up.png-3be2400b4373c3207f020e3482f4646b.ctex::
+crate.png::CompressedTexture2D::1576580246681874849::1787137864::1787137899::1::::<><><>0<>0<>e32a4607e6805956c0161bd78345d356<>res://.godot/imported/crate.png-2933308ab5b762abc79b291899c6aecd.ctex::
+door-opened.png::CompressedTexture2D::7238135560639539353::1787137864::1787137899::1::::<><><>0<>0<>656b1b17c7220dcadb8d249097f77891<>res://.godot/imported/door-opened.png-abd6304904b66fd38c6203a188aa2819.ctex::
+door.png::CompressedTexture2D::1439856918030489289::1787137864::1787137899::1::::<><><>0<>0<>e1c2e975733cf3468a24b0c0f287f755<>res://.godot/imported/door.png-7d8d369451a94b5cbf24b0336b29848b.ctex::
+face-block.png::CompressedTexture2D::6616240356109044708::1787137864::1787137899::1::::<><><>0<>0<>86068f942cdd4118f717c9370c968f88<>res://.godot/imported/face-block.png-4013177e6c8ef7befa7d52908bf58728.ctex::
+house.png::CompressedTexture2D::3230124854923058754::1787137864::1787137899::1::::<><><>0<>0<>869a5a492e0ed3bc4a42273227c0c1fc<>res://.godot/imported/house.png-867df19b14c34ab1ad18e8053cf05e31.ctex::
+palm.png::CompressedTexture2D::3702376157778831581::1787137864::1787137899::1::::<><><>0<>0<>09523e19f82dcd397de96805b9b92fc5<>res://.godot/imported/palm.png-1041c472274c360efd7d398a2763a1e9.ctex::
+pine.png::CompressedTexture2D::2419183167722749095::1787137864::1787137899::1::::<><><>0<>0<>406c49aa3b10202334ed3831db516435<>res://.godot/imported/pine.png-9928ae042a79f55f91abc4829bdd366e.ctex::
+plant-house.png::CompressedTexture2D::1269368972045798202::1787137864::1787137899::1::::<><><>0<>0<>88e97cc305a20faa71876f1c6fef319a<>res://.godot/imported/plant-house.png-9a31cf506ecba1ff4fbb00929a3cd4af.ctex::
+platform-long.png::CompressedTexture2D::1856304328536232829::1787137864::1787137899::1::::<><><>0<>0<>73a0f3a59ea7520050a81e3340fe844a<>res://.godot/imported/platform-long.png-f9cbf13a846cf643f76fd09fffe3d162.ctex::
+rock-1.png::CompressedTexture2D::8628838987881615835::1787137864::1787137899::1::::<><><>0<>0<>bdccfcfc7e1527d080193f4db16218bb<>res://.godot/imported/rock-1.png-3716f9517085c8b5e8baf3416562ede6.ctex::
+rock-2.png::CompressedTexture2D::5129967262462583076::1787137864::1787137899::1::::<><><>0<>0<>e277fd69e2b835add659a1e793af3bc4<>res://.godot/imported/rock-2.png-a2bb18d12f3843517166e93161fbf7f6.ctex::
+rock.png::CompressedTexture2D::6340207577243778760::1787137864::1787137899::1::::<><><>0<>0<>b39985af8d72a2ec7f48c1671cfdf858<>res://.godot/imported/rock.png-d56017466e945c1712b2b2a07c187e66.ctex::
+shrooms.png::CompressedTexture2D::1041299729922091608::1787137864::1787137899::1::::<><><>0<>0<>10281a243767944f130ab79264274d3d<>res://.godot/imported/shrooms.png-86dfe2d7aa457c69501f55aab5e8218e.ctex::
+sign.png::CompressedTexture2D::8173221636298133113::1787137864::1787137899::1::::<><><>0<>0<>3521b6ccd4ed268b4e53ef1b2f113470<>res://.godot/imported/sign.png-b4664034469c00ee1657ff45ae1cefcb.ctex::
+skulls.png::CompressedTexture2D::6079829885163264103::1787137864::1787137899::1::::<><><>0<>0<>d4ac1eb72742ee9bc7677953355c52e5<>res://.godot/imported/skulls.png-0993d2d5cc87c283df5f8d685a1dd889.ctex::
+small-platform.png::CompressedTexture2D::6394249263279332054::1787137864::1787137899::1::::<><><>0<>0<>decd35ada6e2d0725ecc52b51968d883<>res://.godot/imported/small-platform.png-f503ea9226399e18df1e3342f408090e.ctex::
+spike-skull.png::CompressedTexture2D::3179901528755202168::1787137864::1787137899::1::::<><><>0<>0<>5995647f7c4da1b19fdfd61ccb4f010b<>res://.godot/imported/spike-skull.png-fca4aaf25b5fb0812306c28f1185fac2.ctex::
+spikes-top.png::CompressedTexture2D::8810140970759753225::1787137864::1787137899::1::::<><><>0<>0<>f520bb80ba3465cedd641ac2d6f37f75<>res://.godot/imported/spikes-top.png-1d9ff9f9bb75c7ffa3ccd6a739a4ee7a.ctex::
+spikes.png::CompressedTexture2D::4522210111237208775::1787137864::1787137899::1::::<><><>0<>0<>adfe1cfb12b8bf42b2332d5533d81be0<>res://.godot/imported/spikes.png-e66b6f4dffec5c973231c3539cc53784.ctex::
+straw-house.png::CompressedTexture2D::7508065233102663480::1787137864::1787137899::1::::<><><>0<>0<>9a01ceedb27ddb711a7e1f15162d3330<>res://.godot/imported/straw-house.png-44004987a547607118e8d14601814ddd.ctex::
+tree-house.png::CompressedTexture2D::8894642586607424375::1787137864::1787137899::1::::<><><>0<>0<>dee4fb1928c546cd84c74f4694c77214<>res://.godot/imported/tree-house.png-5b7cd41b5d832da7c9f09840abf19b9d.ctex::
+tree.png::CompressedTexture2D::960785555453638383::1787137864::1787137899::1::::<><><>0<>0<>6c4b2ef3c250f98d61b1a3a13e8ff316<>res://.godot/imported/tree.png-b98d41a3ec5e306b953d6c7a45e8525e.ctex::
+wooden-house.png::CompressedTexture2D::7889159833546459608::1787137864::1787137899::1::::<><><>0<>0<>f7efd503df55e16b745854b4bd3f02dc<>res://.godot/imported/wooden-house.png-2d16ce53044c0a9a5316cbd0433e848e.ctex::
+::res://artes/Coletaveis e Efeitos/::1787137864
+::res://artes/Coletaveis e Efeitos/Sunnyland FX/::1787137864
+::res://artes/Coletaveis e Efeitos/Sunnyland FX/Previews/::1787137864
+::res://artes/Coletaveis e Efeitos/Sunnyland FX/Sprites/::1787137864
+::res://artes/Coletaveis e Efeitos/Sunnyland FX/Sprites/enemy-death/::1787137899
+enemy-death-1.png::CompressedTexture2D::1267397155789347758::1787137864::1787137899::1::::<><><>0<>0<>b2544e74132e6fad40da75a4798a841c<>res://.godot/imported/enemy-death-1.png-63eeeddb04fc7068809577d1e12142e6.ctex::
+enemy-death-2.png::CompressedTexture2D::852637904436698978::1787137864::1787137899::1::::<><><>0<>0<>3d48b36884aaf8b051fa9b55216ad7bb<>res://.godot/imported/enemy-death-2.png-522f9c1f9b28f0a34e61a203e4f80c1a.ctex::
+enemy-death-3.png::CompressedTexture2D::1589511605596193122::1787137864::1787137899::1::::<><><>0<>0<>a91e81e6379d9829b3d39c073ee1873e<>res://.godot/imported/enemy-death-3.png-e84dcb30a952f792e7c477ec2905c744.ctex::
+enemy-death-4.png::CompressedTexture2D::2838702132132963618::1787137864::1787137899::1::::<><><>0<>0<>97b43ab50d1c2e67226df693ab76b14f<>res://.godot/imported/enemy-death-4.png-b95068c21a75392e1a8ea5f5cbb72972.ctex::
+enemy-death-5.png::CompressedTexture2D::9107650110265543346::1787137864::1787137899::1::::<><><>0<>0<>7450e89c9e790db54f9b7e3afc45c83c<>res://.godot/imported/enemy-death-5.png-4c4fcc6620ff91fc02c303222797c8e1.ctex::
+enemy-death-6.png::CompressedTexture2D::9193276918492369753::1787137864::1787137899::1::::<><><>0<>0<>f2bc88cee6c9ee01656468b261227eba<>res://.godot/imported/enemy-death-6.png-cb99ecc294e0aeb1fac255a936e84a13.ctex::
+::res://artes/Coletaveis e Efeitos/Sunnyland FX/Sprites/item-feedback/::1787137899
+item-feedback-1.png::CompressedTexture2D::119140609056186639::1787137864::1787137899::1::::<><><>0<>0<>86211697eb72f22dc7c9afcb5969fef5<>res://.godot/imported/item-feedback-1.png-91295230236c9c7f0e08299c0a0081f9.ctex::
+item-feedback-2.png::CompressedTexture2D::1206285697073836413::1787137864::1787137899::1::::<><><>0<>0<>1e99b8923023457e07991197b7ce7c6f<>res://.godot/imported/item-feedback-2.png-7158914423053e87db0651606fe4a1f8.ctex::
+item-feedback-3.png::CompressedTexture2D::1944750812110280856::1787137864::1787137899::1::::<><><>0<>0<>186eaad0b37333f771dab4bd4a4a04e5<>res://.godot/imported/item-feedback-3.png-6a7cf972ce9149d5bd10658711d7316a.ctex::
+item-feedback-4.png::CompressedTexture2D::8356741883339056651::1787137864::1787137899::1::::<><><>0<>0<>5401ffb5d4e5527cd3b96d70c6c3cfb1<>res://.godot/imported/item-feedback-4.png-3ee9ba7dfd80d4dcd4414f2b36e80da4.ctex::
+::res://artes/Coletaveis e Efeitos/Sunnyland FX/Spritesheets/::1787137899
+enemy-deadth.png::CompressedTexture2D::598257894104184775::1787137864::1787137899::1::::<><><>0<>0<>348aa17ef20ce9e42151307194a0a684<>res://.godot/imported/enemy-deadth.png-b3e83a1f90dda6b2c04c2abac13260ca.ctex::
+item-feedback.png::CompressedTexture2D::6509768236553840667::1787137864::1787137899::1::::<><><>0<>0<>915522b2a448c5b84c5d077d1d1c5444<>res://.godot/imported/item-feedback.png-86e11fefa5c3aefd0bdcba23924101a9.ctex::
+::res://artes/Coletaveis e Efeitos/Sunnyland items/::1787137864
+::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/::1787137864
+::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/::1787137899
+cherry-1.png::CompressedTexture2D::4244492968944277987::1787137864::1787137899::1::::<><><>0<>0<>1f1dd12df713c40ecba53e01e217ce82<>res://.godot/imported/cherry-1.png-f6d54cc6a8f06a7862302761ef2b8481.ctex::
+cherry-2.png::CompressedTexture2D::3178543783889343354::1787137864::1787137899::1::::<><><>0<>0<>dcb999443ad4fa6cd50bfa2203a245b8<>res://.godot/imported/cherry-2.png-a8050a7c4e2fbd365b339fa75c94beab.ctex::
+cherry-3.png::CompressedTexture2D::4028976743062700125::1787137864::1787137899::1::::<><><>0<>0<>a227ea3b1d6bbbb2c98d559a64081a26<>res://.godot/imported/cherry-3.png-7f161634100fc1a4bd3302d6e1a8d26f.ctex::
+cherry-4.png::CompressedTexture2D::8602970918638178552::1787137864::1787137899::1::::<><><>0<>0<>12f21ef138c559070678c40b37ccec5b<>res://.godot/imported/cherry-4.png-50a434318b32cd3e77262163e2c288dc.ctex::
+cherry-5.png::CompressedTexture2D::8843653690345150020::1787137864::1787137899::1::::<><><>0<>0<>f286dbb3572c54fb418d03c047d4cf87<>res://.godot/imported/cherry-5.png-393645502385b6ef41478814f676ccea.ctex::
+cherry-6.png::CompressedTexture2D::2145907072768098545::1787137864::1787137899::1::::<><><>0<>0<>62064c30baa1ce4e6f5b63569c85547e<>res://.godot/imported/cherry-6.png-d64674d2f8485190b38be6aafb3c5e87.ctex::
+cherry-7.png::CompressedTexture2D::6018963320434718479::1787137864::1787137899::1::::<><><>0<>0<>2fe6e428bb4dc5115ee5acba88a7356e<>res://.godot/imported/cherry-7.png-1976133315084c9422edd9f83f1ab994.ctex::
+::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/gem/::1787137899
+gem-1.png::CompressedTexture2D::5425026869407624659::1787137864::1787137899::1::::<><><>0<>0<>faedb91b5083975f719797bbb21a5160<>res://.godot/imported/gem-1.png-f6bd8a4a0c03370f95926ce8a9173a31.ctex::
+gem-2.png::CompressedTexture2D::2984380888829003415::1787137864::1787137899::1::::<><><>0<>0<>b596990ecff5a720f5d7aea94c747b7f<>res://.godot/imported/gem-2.png-67a019682b9609dc6d593086995b4214.ctex::
+gem-3.png::CompressedTexture2D::6070009399774515433::1787137864::1787137899::1::::<><><>0<>0<>fec711b2be198d22e346c3509c121596<>res://.godot/imported/gem-3.png-eee47197e14d6d4023da3936849793db.ctex::
+gem-4.png::CompressedTexture2D::5845548466004607682::1787137864::1787137899::1::::<><><>0<>0<>aa099f7b181c10b69696059d8b8d227c<>res://.godot/imported/gem-4.png-808b5245b4985ad97dc27178ef7bdfc1.ctex::
+gem-5.png::CompressedTexture2D::505448568928920415::1787137864::1787137899::1::::<><><>0<>0<>8095af859beeeef2036a9ffaa08dcbb3<>res://.godot/imported/gem-5.png-10f945af82b53461b83850cf0034794a.ctex::
+::res://artes/Coletaveis e Efeitos/Sunnyland items/Spritesheets/::1787137899
+cherry.png::CompressedTexture2D::7305799564051814720::1787137864::1787137899::1::::<><><>0<>0<>b2a75c3a50600cd99b42aa70fa723ea9<>res://.godot/imported/cherry.png-37cbe1d85188b802d755d45992e2f0a8.ctex::
+gem.png::CompressedTexture2D::4407584251782037626::1787137864::1787137899::1::::<><><>0<>0<>6506fae258a9483c25a392ce6ee517ee<>res://.godot/imported/gem.png-7e7733d6ceeddc259cab6caf034cadde.ctex::
+::res://artes/Personagem e Inimigos/::1787137864
+::res://artes/Personagem e Inimigos/eagle/::1787137864
+::res://artes/Personagem e Inimigos/eagle/Sprites/::1787137864
+::res://artes/Personagem e Inimigos/eagle/Sprites/attack/::1787137899
+eagle-attack-1.png::CompressedTexture2D::7502984343531551476::1787137864::1787137899::1::::<><><>0<>0<>9981d5b3d5e8f2392c3d8b26d08049a7<>res://.godot/imported/eagle-attack-1.png-56a4ec11f4dd7c1bb0706cbc41fcdec9.ctex::
+eagle-attack-2.png::CompressedTexture2D::4563780686391904909::1787137864::1787137899::1::::<><><>0<>0<>96c1f79bcff7004a4a9c11c293fc89cb<>res://.godot/imported/eagle-attack-2.png-c6b0c28cdc144fe3564b07e2f83745ce.ctex::
+eagle-attack-3.png::CompressedTexture2D::3039626504075717341::1787137864::1787137899::1::::<><><>0<>0<>fe0b3369d8d46b00ed956630b9205cea<>res://.godot/imported/eagle-attack-3.png-12e2ec6fe2b4bb60dd8a63cbe1721247.ctex::
+eagle-attack-4.png::CompressedTexture2D::4268421798781892960::1787137864::1787137899::1::::<><><>0<>0<>9f55df0d6f7f9f0434fdcb443e711422<>res://.godot/imported/eagle-attack-4.png-fceaf1e21824e8380753d6d6fd229d27.ctex::
+::res://artes/Personagem e Inimigos/eagle/Spritesheets/::1787137899
+eagle-attack.png::CompressedTexture2D::7866916194152863::1787137864::1787137899::1::::<><><>0<>0<>468e5fea25519b80ce6a7a6fed7fa0c1<>res://.godot/imported/eagle-attack.png-54d1124587035147a0f65abee5ca6546.ctex::
+::res://artes/Personagem e Inimigos/frog/::1787137864
+::res://artes/Personagem e Inimigos/frog/Sprites/::1787137864
+::res://artes/Personagem e Inimigos/frog/Sprites/idle/::1787137899
+frog-idle-1.png::CompressedTexture2D::5111612583080812196::1787137864::1787137899::1::::<><><>0<>0<>7fdc30536a86abd87f26948f953b39cd<>res://.godot/imported/frog-idle-1.png-379e1621301709e1c4328ce0ce4ec4fd.ctex::
+frog-idle-2.png::CompressedTexture2D::499023576848853717::1787137864::1787137899::1::::<><><>0<>0<>9b3c00232842c71a5e4004b75e84f8de<>res://.godot/imported/frog-idle-2.png-bdd5b7f3f40ab532d28455a8894c445d.ctex::
+frog-idle-3.png::CompressedTexture2D::243837402411558998::1787137864::1787137899::1::::<><><>0<>0<>de30eca38f3348840f1f961e78ad26a0<>res://.godot/imported/frog-idle-3.png-71a54598a80e8961820c1c5faf5c7382.ctex::
+frog-idle-4.png::CompressedTexture2D::5140161996528061062::1787137864::1787137899::1::::<><><>0<>0<>6f366d5738643bb8e254f6b1f041285f<>res://.godot/imported/frog-idle-4.png-d4630df0bab3a98f8cd79bc1ecced544.ctex::
+::res://artes/Personagem e Inimigos/frog/Sprites/jump/::1787137899
+frog-jump-1.png::CompressedTexture2D::5707469612576685705::1787137864::1787137899::1::::<><><>0<>0<>af3cb0bf630a3f86873495e0ce71b1f3<>res://.godot/imported/frog-jump-1.png-43629d4f1a24cc062182669fc6f05a52.ctex::
+frog-jump-2.png::CompressedTexture2D::5448127759653952981::1787137864::1787137899::1::::<><><>0<>0<>4b30e909c8800fca8f300d10ea64dd74<>res://.godot/imported/frog-jump-2.png-cc9f5a55eed6990eb5b0e50fbc264dde.ctex::
+::res://artes/Personagem e Inimigos/frog/Spritesheets/::1787137899
+frog-idle.png::CompressedTexture2D::4823983618509062446::1787137864::1787137899::1::::<><><>0<>0<>5ab1ade328663ffabafe5ab064d8720a<>res://.godot/imported/frog-idle.png-accf316bf25368acad945354a67b8cf7.ctex::
+frog-jump.png::CompressedTexture2D::7112049823018993628::1787137864::1787137899::1::::<><><>0<>0<>f34a2d8e25cd18151063d740b48e1821<>res://.godot/imported/frog-jump.png-918a7882a2af721a850a14de58b826c1.ctex::
+::res://artes/Personagem e Inimigos/Inimigo Original/::1787137899
+spritesheet.png::CompressedTexture2D::7916598776815987080::1787137864::1787137899::1::::<><><>0<>0<>341633c46bf19f73a9f37c84e1c45b01<>res://.godot/imported/spritesheet.png-b5a118062b5d55a5000f75fe4fa1ca2b.ctex::
+::res://artes/Personagem e Inimigos/Inimigo Original/opossum/::1787137899
+opossum-1.png::CompressedTexture2D::2120700556009944933::1787137864::1787137899::1::::<><><>0<>0<>500f3552756c574266ca327aec81a663<>res://.godot/imported/opossum-1.png-f1e1db74a7c29eb2897a7854e1acc60a.ctex::
+opossum-2.png::CompressedTexture2D::938788647676924865::1787137864::1787137899::1::::<><><>0<>0<>f91dea9444518453a733d0e4d3c2bbed<>res://.godot/imported/opossum-2.png-98671ad06bc33f4c42c6fc52ff9385f8.ctex::
+opossum-3.png::CompressedTexture2D::4172326557195196647::1787137864::1787137899::1::::<><><>0<>0<>b0e6ad91364b5522b4087dcdfdcf4d14<>res://.godot/imported/opossum-3.png-6024fcd3c7a52dcf3db1381fc0d60e4e.ctex::
+opossum-4.png::CompressedTexture2D::1031698592679094815::1787137864::1787137899::1::::<><><>0<>0<>ce27a6ac0cbedcfd4db5ebd41f25f73a<>res://.godot/imported/opossum-4.png-adcf4547bca92e6785dca1e376ab65a6.ctex::
+opossum-5.png::CompressedTexture2D::1644540910811028792::1787137864::1787137899::1::::<><><>0<>0<>5a41d1c2256a8ea8d8e3c24e815823d0<>res://.godot/imported/opossum-5.png-bb9618c8839cfd5f76ce42914c943097.ctex::
+opossum-6.png::CompressedTexture2D::6629827426485882173::1787137864::1787137899::1::::<><><>0<>0<>9d89cbaff83ab3d3146b8d54b3e67c66<>res://.godot/imported/opossum-6.png-8850a35241069225d123b2cbf9759422.ctex::
+::res://artes/Personagem e Inimigos/Player/::1787137899
+Spritesheet.png::CompressedTexture2D::1064412914349077905::1787137864::1787137899::1::::<><><>0<>0<>6ce34fa028f35d4270cd1d1a62285c78<>res://.godot/imported/Spritesheet.png-08330622f0e3e67a010f6f6ba4d62759.ctex::
+::res://artes/Personagem e Inimigos/Player/Sprites/::1787137864
+::res://artes/Personagem e Inimigos/Player/Sprites/climb/::1787137899
+player-climb-1.png::CompressedTexture2D::4735782499326010070::1787137864::1787137899::1::::<><><>0<>0<>59b06188420ab132b5e1315158c1c7c5<>res://.godot/imported/player-climb-1.png-7117f9211f7284c61774886cd65dbe2a.ctex::
+player-climb-2.png::CompressedTexture2D::1748811956944177487::1787137864::1787137899::1::::<><><>0<>0<>e10619e8efd9e81bf710188e015fd4c0<>res://.godot/imported/player-climb-2.png-4a47a56e6f580ad45c945bad5908a28a.ctex::
+player-climb-3.png::CompressedTexture2D::3185038247295687697::1787137864::1787137899::1::::<><><>0<>0<>c34198f3e47e2eb6aacae31f30aa21ee<>res://.godot/imported/player-climb-3.png-deaafc434823f07c91979ea5a79986ff.ctex::
+::res://artes/Personagem e Inimigos/Player/Sprites/crouch/::1787137899
+player-crouch-1.png::CompressedTexture2D::3918346813364936968::1787137864::1787137899::1::::<><><>0<>0<>adec64d9d5714864e422d21be2ee510a<>res://.godot/imported/player-crouch-1.png-4e522888bacd3ad54c7016bdfa6aafae.ctex::
+player-crouch-2.png::CompressedTexture2D::274587096325019893::1787137864::1787137899::1::::<><><>0<>0<>55cfd117ae41d2c974339179b49e73b6<>res://.godot/imported/player-crouch-2.png-5adc03a12554d9b949910e1d372adf44.ctex::
+::res://artes/Personagem e Inimigos/Player/Sprites/Dizzy/::1787137899
+Dizzy1.png::CompressedTexture2D::1236302368995067106::1787137864::1787137899::1::::<><><>0<>0<>71c0017f6b2e9c352d466626fd04d103<>res://.godot/imported/Dizzy1.png-20494d77f0e4646bf6d2fda113973600.ctex::
+Dizzy2.png::CompressedTexture2D::6292453939768851748::1787137864::1787137899::1::::<><><>0<>0<>cd02081047221408e790ca2f83ba94b8<>res://.godot/imported/Dizzy2.png-82a1d033862f4e64b54f5f330440537c.ctex::
+Dizzy3.png::CompressedTexture2D::2774693619536227774::1787137864::1787137899::1::::<><><>0<>0<>efe88cab7a8090bd0b09b3e0cd9886ef<>res://.godot/imported/Dizzy3.png-05c4047a12d896e8f1f3efefb8efd9d1.ctex::
+Dizzy4.png::CompressedTexture2D::1301945703805364598::1787137864::1787137899::1::::<><><>0<>0<>3af6ce2f96a225b8fe56b5095e709394<>res://.godot/imported/Dizzy4.png-46e49e49eed1b2bca57c8832f0e2452a.ctex::
+Dizzy5.png::CompressedTexture2D::4045006441888372762::1787137864::1787137899::1::::<><><>0<>0<>6abaa54a31e01e4685addaabf2d7ee01<>res://.godot/imported/Dizzy5.png-dc558ebea286fba42fc7a5e2371baf17.ctex::
+Dizzy6.png::CompressedTexture2D::2222566079812730410::1787137864::1787137899::1::::<><><>0<>0<>d1caf12fb19d2d8a0ecbf0f6f751c4dc<>res://.godot/imported/Dizzy6.png-1707b905a6a98fe273e2e7f510ebb02e.ctex::
+::res://artes/Personagem e Inimigos/Player/Sprites/hurt/::1787137899
+player-hurt-1.png::CompressedTexture2D::656283952274940246::1787137864::1787137899::1::::<><><>0<>0<>32833723b2a9b224aa837cab3fd6dc2e<>res://.godot/imported/player-hurt-1.png-b573eba943b67ad864477460aeaa41bd.ctex::
+player-hurt-2.png::CompressedTexture2D::4615786672606928213::1787137864::1787137899::1::::<><><>0<>0<>f26d61a624b99cbfa3640239b31b2efd<>res://.godot/imported/player-hurt-2.png-a692ec168dd67d72091c93473df534d1.ctex::
+::res://artes/Personagem e Inimigos/Player/Sprites/Hurt2/::1787137899
+hurt-2.png::CompressedTexture2D::4090700302805630688::1787137864::1787137899::1::::<><><>0<>0<>58371979e4be3053c0a78a9d89e768f9<>res://.godot/imported/hurt-2.png-f3758c14ab692538a95244be9bfd4721.ctex::
+::res://artes/Personagem e Inimigos/Player/Sprites/idle/::1787137899
+player-idle-1.png::CompressedTexture2D::7751675664877760844::1787137864::1787137899::1::::<><><>0<>0<>f59fe198ec3035860b81840b49f43fad<>res://.godot/imported/player-idle-1.png-dd7a6b18f8835ee90d9debb51496d3d9.ctex::
+player-idle-2.png::CompressedTexture2D::9175236612670744522::1787137864::1787137899::1::::<><><>0<>0<>22c1af9fe89e18bda45d9b7268e97e77<>res://.godot/imported/player-idle-2.png-fcd78c484a32dc16cbafa852c6d0a4fd.ctex::
+player-idle-3.png::CompressedTexture2D::7737042157296210278::1787137864::1787137899::1::::<><><>0<>0<>2da4faf1ff1ddc4a66f6b8eff9d7170f<>res://.godot/imported/player-idle-3.png-07a580ab0af9a4eb1f21f4c8a89749d8.ctex::
+player-idle-4.png::CompressedTexture2D::6877471943846352534::1787137864::1787137899::1::::<><><>0<>0<>ca29ef288bd761f72681c90a2782efed<>res://.godot/imported/player-idle-4.png-5965e3b751a9b378312ffea7c92627c4.ctex::
+::res://artes/Personagem e Inimigos/Player/Sprites/jump/::1787137899
+player-jump-1.png::CompressedTexture2D::3582860714916408863::1787137864::1787137899::1::::<><><>0<>0<>768d18e4c956748caadfd0304156987f<>res://.godot/imported/player-jump-1.png-3b35c70abcfcb485201fb7846d140226.ctex::
+player-jump-2.png::CompressedTexture2D::4562130529867339787::1787137864::1787137899::1::::<><><>0<>0<>ba67d2c54963f3c2d1767eb85f38ef69<>res://.godot/imported/player-jump-2.png-5df757ca2078990d8ddb0f0eaa4f7855.ctex::
+::res://artes/Personagem e Inimigos/Player/Sprites/LookUp/::1787137899
+lookUp.png::CompressedTexture2D::8679984484435627759::1787137864::1787137899::1::::<><><>0<>0<>e206e3ab3ba02c4a3106464af6ea7073<>res://.godot/imported/lookUp.png-7dede42f7d5a82a3ffce0c545b7c0cfb.ctex::
+::res://artes/Personagem e Inimigos/Player/Sprites/Roll/::1787137899
+Roll1.png::CompressedTexture2D::2594989272592616606::1787137864::1787137899::1::::<><><>0<>0<>1760ca1364c080eec69646fae94dcabb<>res://.godot/imported/Roll1.png-deab55196e5c1e942089fbce4f5a160d.ctex::
+Roll2.png::CompressedTexture2D::5852585337367769005::1787137864::1787137899::1::::<><><>0<>0<>8eb9361421fb96b49b226e07bf5139db<>res://.godot/imported/Roll2.png-af9049c4da11278c7577fca26542326d.ctex::
+Roll3.png::CompressedTexture2D::6048894838201142913::1787137864::1787137899::1::::<><><>0<>0<>0a4f3b71de51eed41f1377482903c41f<>res://.godot/imported/Roll3.png-bb6fdd2eca040ccf28bf913c2e47eaf0.ctex::
+Roll4.png::CompressedTexture2D::639397453363369679::1787137864::1787137899::1::::<><><>0<>0<>f8345f6077dec523f2f508d55e58d493<>res://.godot/imported/Roll4.png-95845645e9d9db1aa36ff4b0f4e87919.ctex::
+::res://artes/Personagem e Inimigos/Player/Sprites/run/::1787137899
+player-run-1.png::CompressedTexture2D::8693181418839552414::1787137864::1787137899::1::::<><><>0<>0<>955d217e3a1a75325d48639bc343e806<>res://.godot/imported/player-run-1.png-cdb8f8fa568525157b213978cf526969.ctex::
+player-run-2.png::CompressedTexture2D::6415540993505931082::1787137864::1787137899::1::::<><><>0<>0<>21a139805977a61e68b8296ba6f764ad<>res://.godot/imported/player-run-2.png-3a6a1986ef88ffac760d89add8eee086.ctex::
+player-run-3.png::CompressedTexture2D::995550167583203728::1787137864::1787137899::1::::<><><>0<>0<>44d595f00b793fdfd1b51fba6787a047<>res://.godot/imported/player-run-3.png-692a345f6cb33a6e17d10f878341b65d.ctex::
+player-run-4.png::CompressedTexture2D::5750496971102340745::1787137864::1787137899::1::::<><><>0<>0<>bc71b86a8e00e81ffbb03f9fefff267c<>res://.godot/imported/player-run-4.png-aa697a0054f692225039fbe6de6df48c.ctex::
+player-run-5.png::CompressedTexture2D::9000887874935649828::1787137864::1787137899::1::::<><><>0<>0<>79e2d47af891e0d9ce67ec915175698a<>res://.godot/imported/player-run-5.png-256f9683340635f6089a708edb3428ff.ctex::
+player-run-6.png::CompressedTexture2D::4924248356772148147::1787137864::1787137899::1::::<><><>0<>0<>03f2f6d119ba7c1734d55fa6f6cac51c<>res://.godot/imported/player-run-6.png-b2a05455a9fb0a5ed6842752d952a7dc.ctex::
+::res://artes/Personagem e Inimigos/Player/Sprites/Victory/::1787137899
+Victory.png::CompressedTexture2D::1296350443245595727::1787137864::1787137899::1::::<><><>0<>0<>b6150a4abe7d126ed3fe05608931ca39<>res://.godot/imported/Victory.png-58f192f60a21057a70a166842b26a5ff.ctex::
+::res://artes/Personagem e Inimigos/Player/Sprites/WallGrab/::1787137899
+wall-grab1.png::CompressedTexture2D::2756649273113526568::1787137864::1787137899::1::::<><><>0<>0<>9dac12107f9565bb9c14cf9b3d150cc6<>res://.godot/imported/wall-grab1.png-ae223061eff3281d131a7b1e6e774f09.ctex::
+wall-grab2.png::CompressedTexture2D::2595403815201821105::1787137864::1787137899::1::::<><><>0<>0<>e1c3ff329d5fcd762d02b0cf63ae62fb<>res://.godot/imported/wall-grab2.png-c5b79c8f0bbb128e37a85a3212fe08c5.ctex::
+::res://Godot/::1787141435
+editor_settings-4.7.tres::EditorSettings::7537496948474406707::1787141435::0::1::::<><><>0<>0<><>::
+::res://Godot/app_userdata/::1787137896
+::res://Godot/app_userdata/Plataforma - Avaliacao Pratica/::1787137905
+::res://Godot/app_userdata/Plataforma - Avaliacao Pratica/logs/::1787137905
+godot.log::TextFile::-1::1787142010::0::1::::<><><>0<>0<><>::
+::res://Godot/export_templates/::1787137896
+::res://Godot/Godot/::1787137896
+::res://Godot/Godot/feature_profiles/::1787137896
+::res://Godot/Godot/script_templates/::1787137896
+::res://Godot/Godot/text_editor_themes/::1787137896
+::res://resources/::1787138124
+ground_tileset.tres::TileSet::8517712374820970278::1787138124::0::1::::<><><>0<>0<><>::uid://cqsqtuggcphdq::::res://artes/Ambiente/tileset.png
+::res://scenes/::1787141579
+area_2d.tscn::PackedScene::7157140284184914559::1787141154::0::1::::<><><>0<>0<><>::uid://cjj6nuk7ujg6v::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/gem/gem-1.png
+cereja.tscn::PackedScene::7756816206938088642::1787138432::0::1::::<><><>0<>0<><>::uid://blw5galla7mga::::res://scripts/cereja.gd<>uid://b1qcgdagekm4j::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-1.png<>uid://bljyffntywjd7::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-2.png<>uid://bxnwwnarg877v::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-3.png<>uid://dutlw6jvcvoxk::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-4.png<>uid://dx86xi7bef6yq::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-5.png<>uid://5tq1navml6q4::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-6.png<>uid://cr0vpgfqcbaqh::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-7.png
+hud.tscn::PackedScene::5068721135648212600::1787137864::0::1::::<><><>0<>0<><>::uid://budhukih1t87j::::res://scripts/hud.gd
+inimigo.tscn::PackedScene::6936142149219550728::1787138639::0::1::::<><><>0<>0<><>::uid://lj4w6ci2qbhk::::res://scripts/inimigo.gd<>uid://5hjvmlpv0xcn::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-1.png<>uid://nm0yg6jrf6x6::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-2.png<>uid://b0pdux11ar5bf::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-3.png<>uid://ox06pnw5rfit::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-4.png<>uid://xovl35wawoxc::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-5.png<>uid://c1psj3gf1lodh::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-6.png
+killzone.tscn::PackedScene::-1::1787137864::0::1::::<><><>0<>0<><>::res://scripts/killzone.gd
+level.tscn::PackedScene::3654818225453991458::1787141359::0::1::::<><><>0<>0<><>::uid://dtmbqi8pvd1m5::::res://resources/ground_tileset.tres<>uid://bslv657lkuxlb::::res://artes/Ambiente/Background/back.png<>uid://jys37nbh1cxe::::res://artes/Ambiente/Decorativos/bush.png<>uid://cwlij7dxjg5we::::res://artes/Ambiente/Decorativos/rock.png<>uid://bap4uf5b8ahgp::::res://artes/Ambiente/Decorativos/pine.png<>uid://dm4llwt7k3v50::::res://scenes/player.tscn<>uid://dpmjikj1kt488::::res://scenes/placa.tscn<>uid://dirpvn4q6s02i::::res://scenes/cereja.tscn<>uid://c526ioqdthqs3::::res://scenes/inimigo.tscn<>res://scenes/killzone.tscn<>uid://cehldju8r0g0w::::res://scenes/hud.tscn<>res://scenes/pause_menu.tscn<>uid://cqkuuyog5erm::::res://scenes/power_up.tscn
+main_menu.tscn::PackedScene::-1::1787137864::0::1::::<><><>0<>0<><>::res://scripts/main_menu.gd
+pause_menu.tscn::PackedScene::-1::1787137864::0::1::::<><><>0<>0<><>::res://scripts/pause_menu.gd
+placa.tscn::PackedScene::8237428518316850607::1787141359::0::1::::<><><>0<>0<><>::uid://coqd0v8funs5t::::res://scripts/placa.gd<>uid://dopf1b0186smr::::res://artes/Ambiente/Decorativos/sign.png
+player.tscn::PackedScene::8062083846590220073::1787138124::0::1::::<><><>0<>0<><>::uid://cwktvwf3qt0rv::::res://scripts/player.gd<>uid://dio773ks8cmym::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-1.png<>uid://d3ys2okmc1e3s::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-2.png<>uid://dih47o0ph4gru::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-3.png<>uid://c48q7ttk08tja::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-4.png<>uid://brbtgssq7e6s6::::res://artes/Personagem e Inimigos/Player/Sprites/jump/player-jump-1.png<>uid://b586vgr3uvj68::::res://artes/Personagem e Inimigos/Player/Sprites/jump/player-jump-2.png<>uid://dv4bosvltav47::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-1.png<>uid://bxyh1b8406tv::::res://artes/Coletaveis e Efeitos/Sunnyland FX/Sprites/item-feedback/item-feedback-1.png<>uid://cxn0a1ny7g50q::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-2.png<>uid://ogiticsemcbg::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-3.png<>uid://cn6t3y1fbdnan::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-4.png<>uid://d1idkqlu6216w::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-5.png<>uid://ccflwesxgiodv::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-6.png
+power_up.tscn::PackedScene::174051705334390894::1787141579::0::1::::<><><>0<>0<><>::uid://bfxkpux1xdwak::::res://scripts/power_up.gd<>uid://birwk1x3rfd5x::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/gem/gem-2.png
+inimigo_2.tscn::PackedScene::4392838749051364671::1787142529::0::1::::<><><>0<>0<><>::uid://de5rb5wujlsrc::::res://artes/Personagem e Inimigos/eagle/Sprites/attack/eagle-attack-1.png<>uid://b6ay2idsofnj6::::res://artes/Personagem e Inimigos/eagle/Sprites/attack/eagle-attack-2.png<>uid://bjkog7k2lv66l::::res://artes/Personagem e Inimigos/eagle/Sprites/attack/eagle-attack-3.png<>uid://b12wjvu251rh5::::res://artes/Personagem e Inimigos/eagle/Sprites/attack/eagle-attack-4.png
+::res://scripts/::1787142010
+cereja.gd::GDScript::3205746516341105692::1787138428::0::1::::<>Area2D<><>0<>0<><>::
+game_manager.gd::GDScript::3360344382532234774::1787137864::0::1::::<>Node<><>0<>0<><>::
+hud.gd::GDScript::3796851962488906725::1787138353::0::1::::<>CanvasLayer<><>0<>0<><>::
+inimigo.gd::GDScript::792458391774687404::1787137864::0::1::::<>CharacterBody2D<><>0<>0<><>::
+killzone.gd::GDScript::905815648102437200::1787137864::0::1::::<>Area2D<><>0<>0<><>::
+main_menu.gd::GDScript::820924222303875107::1787137864::0::1::::<>Control<><>0<>0<><>::
+pause_menu.gd::GDScript::5807655787482568486::1787137864::0::1::::<>CanvasLayer<><>0<>0<><>::
+placa.gd::GDScript::5788743172432869087::1787140387::0::1::::<>Area2D<><>0<>0<><>::
+player.gd::GDScript::6338831994030152723::1787141359::0::1::::<>CharacterBody2D<><>0<>0<><>::
+power_up.gd::GDScript::2785480634272580458::1787142010::0::1::::<>Area2D<><>0<>0<><>::
+inimigo_2.gd::GDScript::2103019497701389162::1787142549::0::1::::<>CharacterBody2D<><>0<>0<><>::

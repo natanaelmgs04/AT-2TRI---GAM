@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c878b4mhthkpr"]
+
+[ext_resource type="Texture2D" uid="uid://cjj6nuk7ujg6v" path="res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/gem/gem-1.png" id="1_svk5y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qr8b0"]
+size = Vector2(42, 27)
+
+[node name="power up" type="Area2D" unique_id=723776183]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=210678619]
+position = Vector2(9.536743e-07, -1.9073486e-06)
+scale = Vector2(3.1, 2.5)
+texture = ExtResource("1_svk5y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=729407778]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_qr8b0")

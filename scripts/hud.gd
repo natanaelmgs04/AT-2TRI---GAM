@@ -4,6 +4,7 @@ extends CanvasLayer
 
 @onready var score_label: Label = $MarginContainer/ScoreLabel
 
+var cerejas: int = 0
 
 func _ready() -> void:
 	GameManager.score_changed.connect(_on_score_changed)

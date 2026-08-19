@@ -1,3 +1,15 @@
 res://scenes/player.tscn
-res://scenes/level.tscn
 res://resources/ground_tileset.tres
+res://scripts/hud.gd
+res://scripts/cereja.gd
+res://scenes/cereja.tscn
+res://scenes/inimigo.tscn
+res://scripts/placa.gd
+res://scenes/placa.tscn
+res://scripts/player.gd
+res://scenes/level.tscn
+res://scenes/power_up.gd
+res://scenes/power_up.tscn
+res://scripts/power_up.gd
+res://scripts/inimigo_2.gd
+res://scenes/inimigo_2.tscn

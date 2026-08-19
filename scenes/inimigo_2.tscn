@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://b3t6oay1olu44"]
+
+[ext_resource type="Texture2D" uid="uid://de5rb5wujlsrc" path="res://artes/Personagem e Inimigos/eagle/Sprites/attack/eagle-attack-1.png" id="1_3o33r"]
+[ext_resource type="Script" uid="uid://47yon84u0883" path="res://scripts/inimigo_2.gd" id="1_b4512"]
+[ext_resource type="Texture2D" uid="uid://b6ay2idsofnj6" path="res://artes/Personagem e Inimigos/eagle/Sprites/attack/eagle-attack-2.png" id="2_b4512"]
+[ext_resource type="Texture2D" uid="uid://bjkog7k2lv66l" path="res://artes/Personagem e Inimigos/eagle/Sprites/attack/eagle-attack-3.png" id="3_ad4bd"]
+[ext_resource type="Texture2D" uid="uid://b12wjvu251rh5" path="res://artes/Personagem e Inimigos/eagle/Sprites/attack/eagle-attack-4.png" id="4_7lim5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e0ryh"]
+animations = [{
+"frames": [{
+"duration": 0.01,
+"texture": ExtResource("1_3o33r")
+}, {
+"duration": 0.01,
+"texture": ExtResource("2_b4512")
+}, {
+"duration": 0.01,
+"texture": ExtResource("3_ad4bd")
+}, {
+"duration": 0.01,
+"texture": ExtResource("4_7lim5")
+}],
+"loop": 1,
+"name": &"voar",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qr8b0"]
+radius = 18.110771
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_x4qu3"]
+radius = 24.186773
+
+[node name="inimigo2" type="CharacterBody2D" unique_id=397210904]
+script = ExtResource("1_b4512")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1239013607]
+sprite_frames = SubResource("SpriteFrames_e0ryh")
+animation = &"voar"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1975727762]
+shape = SubResource("CircleShape2D_qr8b0")
+
+[node name="RayRight" type="RayCast2D" parent="." unique_id=1313205572]
+
+[node name="RayLeft" type="RayCast2D" parent="." unique_id=568201690]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1146272653]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=727026846]
+shape = SubResource("CircleShape2D_x4qu3")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_hitbox_body_entered"]

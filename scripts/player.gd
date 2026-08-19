@@ -35,3 +35,7 @@ func _update_animation(direction: float, pode_andar: bool) -> void:
 		animated_sprite.play("run")
 	else:
 		animated_sprite.play("idle")
+
+
+func _on_power_up_body_entered(body: Node2D) -> void:
+	SPEED = 500.00
