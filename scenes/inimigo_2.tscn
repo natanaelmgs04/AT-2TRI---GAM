@@ -43,8 +43,10 @@ animation = &"voar"
 shape = SubResource("CircleShape2D_qr8b0")
 
 [node name="RayRight" type="RayCast2D" parent="." unique_id=1313205572]
+target_position = Vector2(24, 0)
 
 [node name="RayLeft" type="RayCast2D" parent="." unique_id=568201690]
+target_position = Vector2(-24, 0)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1146272653]
 
